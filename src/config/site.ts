@@ -36,10 +36,10 @@ export type Project = {
 };
 
 export const site = {
-  /** Temporary brand. Change this one value when you pick a business name. */
-  name: "Digital Experience Designer",
+  /** Business name. */
+  name: "Web Experience Studio",
   /** Short form used in tight spaces (navigation, browser tab). */
-  shortName: "Digital Experience Designer",
+  shortName: "Web Experience Studio",
   /** Optional: your own name. Shown in About when set. */
   ownerName: "Ahmednassir Ali",
   /** Where you are based. */
@@ -48,7 +48,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://example.com",
 
   description:
-    "Digital experience designer creating modern, high-quality websites for businesses in Somaliland and around the world.",
+    "Web Experience Studio: modern, fast, SEO-optimised websites for businesses in Somaliland and around the world, by Ahmednassir, digital experience designer.",
 
   contact: {
     /**
@@ -76,8 +76,8 @@ export const site = {
   hero: {
     /** Each string is one line. Wrap a word in *asterisks* to set it in blue italic. */
     greeting: ["Hello, I’m", "*Ahmednassir*."],
-    role: "Web designer & developer",
-    intro: "I’m a digital experience designer. I create new websites and refresh outdated ones for businesses that want to stand out online.",
+    role: "Digital experience designer",
+    intro: "I’m a digital experience designer and the founder of Web Experience Studio. I create new websites and refresh outdated ones for businesses that want to stand out online.",
     locationLine: "Based in Somaliland · Working worldwide",
     /** Your portrait, shown exactly as supplied (no cut-out, no retouching). */
     photo: {
@@ -250,7 +250,7 @@ export const site = {
   about: {
     /** Wrap a phrase in *asterisks* to set it in blue italic. */
     statement:
-      "I am a *digital experience* designer who designs and builds websites for businesses in Somaliland and around the world.",
+      "I’m a *digital experience* designer and the founder of Web Experience Studio.",
     paragraphs: [
       "Every site is fast, mobile-first and SEO-optimised, so customers find you on Google and reach you in one tap. You work with me directly, from the first idea to launch day.",
     ],

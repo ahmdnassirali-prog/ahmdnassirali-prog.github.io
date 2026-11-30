@@ -11,7 +11,7 @@ const links = [
 ];
 
 /**
- * Logo: a "D." monogram. D for Digital Experience Designer, closed with the same
+ * Logo: a "W." monogram. W for Web Experience Studio, closed with the same
  * full stop the headlines use, set in the blue accent.
  */
 export function Mark({ className = "" }: { className?: string }) {
@@ -19,7 +19,7 @@ export function Mark({ className = "" }: { className?: string }) {
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
       <circle cx="16" cy="16" r="15.25" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="1.2" />
       <path
-        d="M10.5 9.5v13M10.5 9.5h3.25a6.5 6.5 0 0 1 0 13H10.5"
+        d="M8.2 10.2l2.9 11.6 3.6-8.4 3.6 8.4 2.9-11.6"
         fill="none"
         stroke="currentColor"
         strokeWidth="1.7"

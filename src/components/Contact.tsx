@@ -92,6 +92,7 @@ export default function Contact() {
           <p data-reveal className="signature -rotate-3 text-[clamp(3.4rem,8vw,7rem)] leading-none text-blue">
             {site.ownerName.split(" ")[0]}
           </p>
+          <p data-reveal className="label mt-4">{site.hero.role}</p>
           <div aria-hidden="true" className="mt-2 select-none sm:mt-4">
             <FitText className="display hidden leading-[0.82] sm:block">
               {lead} <em>{last}</em>
