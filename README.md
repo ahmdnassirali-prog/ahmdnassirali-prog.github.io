@@ -115,4 +115,4 @@ public/work/              project screenshots
 - **Process** is a plain four-step list (Discovery, Design, Development, Launch).
 - **Pricing** is a vertical list; each package opens to show its full details and a WhatsApp "Get started" button. Edit packages in `site.ts` → `pricing`.
 - **Motion** uses only `transform`, `opacity` and `clip-path`, and respects `prefers-reduced-motion`. Content stays visible if JavaScript is off.
-- **Honesty:** no invented clients, testimonials or numbers. RSSA is labelled as a completed independent concept (not commissioned); QETC as completed client work. Degelsame Hotel is labelled as a completed independent concept.
+- **Honesty:** no invented clients, testimonials or numbers. RSSA is labelled as a completed independent concept (not commissioned); QETC, Tamarta Shipping Agency and PDFLark as completed client work. Degelsame Hotel is labelled as a completed independent concept.

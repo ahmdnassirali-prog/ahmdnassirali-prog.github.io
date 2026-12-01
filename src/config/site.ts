@@ -122,6 +122,40 @@ export const site = {
       },
     },
     {
+      slug: "tamarta",
+      title: "Tamarta",
+      subtitle: "Tamarta Shipping Agency",
+      summary: "A bilingual English and Arabic website for a ship agent and customs clearing agent at Berbera Port.",
+      description:
+        "A full website for a port agent at Berbera. Ship operators can request an itemised port cost estimate (PDA), read a guide to the port and reach the team on WhatsApp, in English or Arabic.",
+      kind: "client",
+      status: "completed",
+      url: "https://tamarta-website-ghw2.vercel.app/",
+      sector: "Logistics & shipping",
+      scope: ["Website design", "Development", "English & Arabic build"],
+      images: {
+        desktop: "/work/tamarta-home.webp",
+        alt: "Tamarta Shipping Agency website homepage: an aerial view of the Berbera Port container terminal with the headline Shipping Agent at Berbera Port.",
+      },
+    },
+    {
+      slug: "pdflark",
+      title: "PDFLark",
+      subtitle: "PDF tools for accountants",
+      summary: "A free PDF toolkit for accountants that works entirely in the browser, so client files are never uploaded.",
+      description:
+        "Fifteen PDF tools (merge, split, compress, convert and more) built for accountants and bookkeepers. Every file is processed on the user's own device, with no sign-up and no upload, so confidential client documents stay private.",
+      kind: "client",
+      status: "completed",
+      url: "https://pdflark.com/",
+      sector: "Web app",
+      scope: ["Website design", "Development"],
+      images: {
+        desktop: "/work/pdflark-home.webp",
+        alt: "PDFLark homepage: the headline PDF tools for accountants. Free., above a grid of tools including Merge, Split and Compress PDF.",
+      },
+    },
+    {
       slug: "rssa",
       title: "RSSA",
       subtitle: "Red Sea Service Agency",
