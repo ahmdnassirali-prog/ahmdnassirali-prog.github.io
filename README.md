@@ -115,5 +115,5 @@ public/work/              project screenshots
 - **Process** is a plain four-step list (Discovery, Design, Development, Launch).
 - **Pricing** is a vertical list; each package opens to show its full details and a WhatsApp "Get started" button. Edit packages in `site.ts` → `pricing`.
 - **Motion** uses only `transform`, `opacity` and `clip-path`, and respects `prefers-reduced-motion`. Content stays visible if JavaScript is off.
-- **Honesty:** no invented clients, testimonials or numbers. Beder Hotel, QETC, Tamarta Shipping Agency and PDFLark are labelled as completed client work; Degelsame Hotel as a completed independent concept (not commissioned).
+- **Honesty:** no invented clients, testimonials or numbers. Beder Hotel, Ambassador Hotel Hargeisa, QETC, Tamarta Shipping Agency and PDFLark are labelled as completed client work.
 - **Selected Work:** with an odd number of projects, the first card runs full width (screenshot beside the text on large screens) so the two-column grid never leaves one card on its own.

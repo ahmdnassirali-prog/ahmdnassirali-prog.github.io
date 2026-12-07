@@ -109,6 +109,23 @@ export const site = {
       },
     },
     {
+      slug: "ambassador",
+      title: "Ambassador Hotel",
+      subtitle: "Ambassador Hotel Hargeisa",
+      summary: "A hotel website for Ambassador Hotel Hargeisa, with rooms, events, guest reviews and online reservations.",
+      description:
+        "A full website for a business hotel on Airport Road, Hargeisa. Guests compare rooms, see events and guest reviews, and reserve online, or reach the hotel on WhatsApp, by phone or by email.",
+      kind: "client",
+      status: "completed",
+      url: "https://www.ambassadorhotelhargeisa.com/",
+      sector: "Hospitality",
+      scope: ["Website design", "Development"],
+      images: {
+        desktop: "/work/ambassador-home.webp",
+        alt: "Ambassador Hotel Hargeisa website homepage: the headline Dream Stay over a smiling host in a suit, with a green Reservation button.",
+      },
+    },
+    {
       slug: "qetc",
       title: "QETC",
       subtitle: "QETC Education & Training Consultancy",
@@ -170,23 +187,6 @@ export const site = {
       images: {
         desktop: "/work/pdflark-home.webp",
         alt: "PDFLark homepage: the headline PDF tools for accountants. Free., above a grid of tools including Merge, Split and Compress PDF.",
-      },
-    },
-    {
-      slug: "degelsame",
-      title: "Degelsame",
-      subtitle: "Degelsame Hotel, Coffee & Restaurant",
-      summary: "A hotel website concept for a hotel, coffee house and restaurant in Hargeisa.",
-      description:
-        "An independent concept for a family hotel in Hargeisa. Guests see the rooms, dining, event hall and gallery, then send a four-step booking request that arrives on the hotel's WhatsApp.",
-      kind: "concept",
-      status: "completed",
-      url: "https://ahmdnassirali-prog.github.io/degelsame-hotel/",
-      sector: "Hospitality",
-      scope: ["Art direction", "Website design", "Development"],
-      images: {
-        desktop: "/work/degelsame-home.webp",
-        alt: "Degelsame Hotel concept homepage: a gold-lit hotel room with the headline Welcome to Pure Luxury & Comfort, above a booking bar for dates, guests and room type.",
       },
     },
   ] as Project[],
