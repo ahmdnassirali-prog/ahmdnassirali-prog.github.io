@@ -92,6 +92,23 @@ export const site = {
 
   projects: [
     {
+      slug: "beder",
+      title: "Beder Hotel",
+      subtitle: "Beder Hotel, Hargeisa",
+      summary: "A hotel website for Beder Hotel in Hargeisa, with rooms and suites, dining, a gallery and online booking.",
+      description:
+        "A full website for a hotel in Hargeisa. Guests browse the rooms and suites, dining and gallery, check availability for their dates and book online, or reach the hotel on WhatsApp.",
+      kind: "client",
+      status: "completed",
+      url: "https://www.bederhotel.com/",
+      sector: "Hospitality",
+      scope: ["Website design", "Development"],
+      images: {
+        desktop: "/work/beder-home.webp",
+        alt: "Beder Hotel website homepage: a hotel bed with gold pillows and the headline Experience Beder Hotel, Luxury Redefined in Hargeisa, with a Book your stay button.",
+      },
+    },
+    {
       slug: "qetc",
       title: "QETC",
       subtitle: "QETC Education & Training Consultancy",
@@ -135,7 +152,7 @@ export const site = {
       scope: ["Website design", "Development", "English & Arabic build"],
       images: {
         desktop: "/work/tamarta-home.webp",
-        alt: "Tamarta Shipping Agency website homepage: an aerial view of the Berbera Port container terminal with the headline Shipping Agent at Berbera Port.",
+        alt: "Tamarta Shipping Agency website homepage: aerial footage of quay cranes loading a container ship, with the headline Shipping Agent at Berbera Port.",
       },
     },
     {
@@ -156,33 +173,20 @@ export const site = {
       },
     },
     {
-      slug: "rssa",
-      title: "RSSA",
-      subtitle: "Red Sea Service Agency",
-      summary: "A logistics website concept for a shipping agency at the Port of Berbera.",
+      slug: "degelsame",
+      title: "Degelsame",
+      subtitle: "Degelsame Hotel, Coffee & Restaurant",
+      summary: "A hotel website concept for a hotel, coffee house and restaurant in Hargeisa.",
       description:
-        "An independent redesign concept. The aim: make a complex service (booking cargo and releasing containers at Berbera) feel clear for importers in Somaliland and Ethiopia, with a quote request one tap away on every screen.",
+        "An independent concept for a family hotel in Hargeisa. Guests see the rooms, dining, event hall and gallery, then send a four-step booking request that arrives on the hotel's WhatsApp.",
       kind: "concept",
       status: "completed",
-      url: "https://rssa-concept-preview.vercel.app/",
-      sector: "Logistics & shipping",
-      scope: ["Art direction", "UX & content", "Responsive design", "Development"],
+      url: "https://ahmdnassirali-prog.github.io/degelsame-hotel/",
+      sector: "Hospitality",
+      scope: ["Art direction", "Website design", "Development"],
       images: {
-        desktop: "/work/rssa-home.webp",
-        mobile: "/work/rssa-mobile.webp",
-        alt: "RSSA concept website homepage: a container ship at sea with the headline Bringing the world to Somaliland.",
-        details: [
-          {
-            src: "/work/rssa-steps.webp",
-            alt: "RSSA concept: a four-step container release guide with a documents checklist.",
-            caption: "Container release, explained in four steps.",
-          },
-          {
-            src: "/work/rssa-brand.webp",
-            alt: "RSSA concept: brand moment set on shipping container doors with the line Your cargo. Our port.",
-            caption: "A brand moment built from the container itself.",
-          },
-        ],
+        desktop: "/work/degelsame-home.webp",
+        alt: "Degelsame Hotel concept homepage: a gold-lit hotel room with the headline Welcome to Pure Luxury & Comfort, above a booking bar for dates, guests and room type.",
       },
     },
   ] as Project[],

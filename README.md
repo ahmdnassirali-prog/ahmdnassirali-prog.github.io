@@ -111,8 +111,9 @@ public/work/              project screenshots
 - **Art direction:** a dark editorial "night edition". Near-black tonal grounds (`--ink-0` to `--ink-3`), warm off-white type (`--bone`), and one restrained electric blue (`--blue`) used for italic emphasis, numerals and live states. All tokens are at the top of `globals.css`.
 - **Type:** Instrument Serif for oversized display headings, Geist for text, Geist Mono for small labels. All self-hosted by `next/font`.
 - **Blue emphasis:** in `site.ts`, wrap a word in asterisks (`"Deserves a *Better*"`) to set it in blue italic.
-- **Hero:** the real RSSA work is staged as layered planes in perspective (second screen, browser, phone) that move at different rates on scroll.
+- **Hero:** greeting, role and intro beside the portrait, shown exactly as supplied in a clean rounded frame.
 - **Process** is a plain four-step list (Discovery, Design, Development, Launch).
 - **Pricing** is a vertical list; each package opens to show its full details and a WhatsApp "Get started" button. Edit packages in `site.ts` → `pricing`.
 - **Motion** uses only `transform`, `opacity` and `clip-path`, and respects `prefers-reduced-motion`. Content stays visible if JavaScript is off.
-- **Honesty:** no invented clients, testimonials or numbers. RSSA is labelled as a completed independent concept (not commissioned); QETC, Tamarta Shipping Agency and PDFLark as completed client work. Degelsame Hotel is labelled as a completed independent concept.
+- **Honesty:** no invented clients, testimonials or numbers. Beder Hotel, QETC, Tamarta Shipping Agency and PDFLark are labelled as completed client work; Degelsame Hotel as a completed independent concept (not commissioned).
+- **Selected Work:** with an odd number of projects, the first card runs full width (screenshot beside the text on large screens) so the two-column grid never leaves one card on its own.
