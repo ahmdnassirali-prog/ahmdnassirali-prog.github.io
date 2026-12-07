@@ -58,9 +58,9 @@ export const site = {
     isPlaceholder: false,
     email: "aahmdnassirali@gmail.com",
     /** WhatsApp number in international format, digits only (no +, spaces or dashes). */
-    whatsapp: "252634444837",
+    whatsapp: "252654444837",
     /** How the number is displayed on the page. */
-    whatsappDisplay: "+252 63 4444837",
+    whatsappDisplay: "+252 65 4444837",
     /** Prefilled WhatsApp message. */
     whatsappMessage: "Hello, I found your portfolio and would like to talk about a website.",
     /**
