@@ -265,6 +265,7 @@ export const site = {
           "Everything in Basic",
           "Premium animated design with one signature feature",
           "Offers/photo gallery and Google Maps location",
+          "Rooms & rates section with WhatsApp booking requests",
           "Basic Google search setup",
         ],
         terms: "2 rounds of revisions · Delivery in 10 days",
@@ -275,7 +276,7 @@ export const site = {
         featured: false,
         features: [
           "Up to 5 pages (Home, Services, About/Team, Offers, Contact)",
-          "Somali + English versions",
+          "Two languages (e.g. English + Swahili or Somali)",
           "Google Business profile cleanup",
           "First month of updates free",
         ],
