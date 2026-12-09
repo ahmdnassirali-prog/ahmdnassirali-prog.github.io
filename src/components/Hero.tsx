@@ -82,7 +82,7 @@ export default function Hero() {
 
           {/* C · about + actions */}
           <div className="relative z-10 mt-12 lg:col-span-7 lg:row-start-2 lg:mt-9">
-            <div className="max-w-[38rem] text-lg leading-relaxed text-bone-2 sm:text-[1.1rem]">
+            <div className="max-w-[38rem] space-y-4 text-lg leading-relaxed text-bone-2 sm:text-[1.1rem]">
               {about.paragraphs.map((p, i) => (
                 <p key={i} data-reveal style={{ ["--d" as string]: `${520 + i * 90}ms` }}>
                   {p}

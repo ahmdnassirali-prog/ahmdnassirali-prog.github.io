@@ -291,6 +291,7 @@ export const site = {
     statement:
       "I’m a *digital experience* designer and the founder of Web Experience Studio.",
     paragraphs: [
+      "From education consultancies and hotels to travel and logistics agencies, I build websites for any business that needs to be found and trusted online.",
       "Every site is fast, mobile-first and SEO-optimised, so customers find you on Google and reach you in one tap. You work with me directly, from the first idea to launch day.",
     ],
     facts: [
