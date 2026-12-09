@@ -109,23 +109,6 @@ export const site = {
       },
     },
     {
-      slug: "ambassador",
-      title: "Ambassador Hotel",
-      subtitle: "Ambassador Hotel Hargeisa",
-      summary: "A hotel website for Ambassador Hotel Hargeisa, with rooms, events, guest reviews and online reservations.",
-      description:
-        "A full website for a business hotel on Airport Road, Hargeisa. Guests compare rooms, see events and guest reviews, and reserve online, or reach the hotel on WhatsApp, by phone or by email.",
-      kind: "client",
-      status: "completed",
-      url: "https://www.ambassadorhotelhargeisa.com/",
-      sector: "Hospitality",
-      scope: ["Website design", "Development"],
-      images: {
-        desktop: "/work/ambassador-home.webp",
-        alt: "Ambassador Hotel Hargeisa website homepage: the headline Dream Stay over a smiling host in a suit, with a green Reservation button.",
-      },
-    },
-    {
       slug: "qetc",
       title: "QETC",
       subtitle: "QETC Education & Training Consultancy",
