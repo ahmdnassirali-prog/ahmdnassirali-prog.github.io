@@ -259,7 +259,7 @@ export const site = {
         featured: false,
         features: [
           "Up to 5 pages (Home, Services, About/Team, Offers, Contact)",
-          "Two languages (e.g. English + Swahili or Somali)",
+          "Two languages (e.g. English + Somali/Arabic/Swahili)",
           "Google Business profile cleanup",
           "First month of updates free",
         ],
