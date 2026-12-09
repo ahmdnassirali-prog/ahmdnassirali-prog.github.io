@@ -323,8 +323,31 @@ export const market: Market = process.env.NEXT_PUBLIC_MARKET === "so" ? "so" : "
 
 type PackageOverride = Partial<Pick<(typeof site.pricing.packages)[number], "price" | "features" | "terms">>;
 
-const marketOverrides: Record<Exclude<Market, "intl">, { packages: Record<string, PackageOverride> }> = {
+const marketOverrides: Record<
+  Exclude<Market, "intl">,
+  { packages: Record<string, PackageOverride>; replaceProjects?: Record<string, Project> }
+> = {
   so: {
+    /** Somali site: show Degelsame (Hargeisa concept) in place of Beder Hotel. */
+    replaceProjects: {
+      beder: {
+        slug: "degelsame",
+        title: "Degelsame",
+        subtitle: "Degelsame Hotel, Coffee & Restaurant",
+        summary: "A hotel website concept for a hotel, coffee house and restaurant in Hargeisa.",
+        description:
+          "An independent concept for a family hotel in Hargeisa. Guests see the rooms, dining, event hall and gallery, then send a four-step booking request that arrives on the hotel's WhatsApp.",
+        kind: "concept",
+        status: "completed",
+        url: "https://ahmdnassirali-prog.github.io/degelsame-hotel/",
+        sector: "Hospitality",
+        scope: ["Art direction", "Website design", "Development"],
+        images: {
+          desktop: "/work/degelsame-home.webp",
+          alt: "Degelsame Hotel concept homepage: a gold-lit hotel room with the headline Welcome to Pure Luxury & Comfort, above a booking bar for dates, guests and room type.",
+        },
+      },
+    },
     packages: {
       Basic: { price: 150 },
       Standard: { price: 200 },
@@ -344,6 +367,10 @@ const marketOverrides: Record<Exclude<Market, "intl">, { packages: Record<string
 if (market !== "intl") {
   const o = marketOverrides[market];
   site.pricing.packages = site.pricing.packages.map((p) => ({ ...p, ...(o.packages[p.name] ?? {}) }));
+  if (o.replaceProjects) {
+    const swap = o.replaceProjects;
+    site.projects = site.projects.map((p) => swap[p.slug] ?? p);
+  }
 }
 
 export type Site = typeof site;
