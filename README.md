@@ -65,8 +65,8 @@ This repo builds two versions of the site:
 
 | Site | Build setting | Pricing |
 |---|---|---|
-| International (ahmednassir.vercel.app, GitHub Pages) | none | $250 / $400 / $700 |
-| Somali market (separate Vercel project) | `NEXT_PUBLIC_MARKET=so` | $150 / $200 / $350 |
+| Portfolio 1, international: ahmednassir1.vercel.app (Vercel project `ahmednassir1`, also GitHub Pages) | none | $250 / $400 / $700 |
+| Portfolio 2, Somali market: ahmednassir2.vercel.app (Vercel project `ahmednassir2`) | `NEXT_PUBLIC_MARKET=so` | $150 / $200 / $350 |
 
 Everything is shared except what is listed under `marketOverrides` at the bottom of `src/config/site.ts`. Change local prices there. Any other edit (projects, design, copy) updates both sites on the next push.
 
