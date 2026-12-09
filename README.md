@@ -59,6 +59,23 @@ To test the production build locally:
 npm run build && npm run start
 ```
 
+## Two markets, one codebase
+
+This repo builds two versions of the site:
+
+| Site | Build setting | Pricing |
+|---|---|---|
+| International (ahmednassir.vercel.app, GitHub Pages) | none | $250 / $400 / $700 |
+| Somali market (separate Vercel project) | `NEXT_PUBLIC_MARKET=so` | $150 / $200 / $350 |
+
+Everything is shared except what is listed under `marketOverrides` at the bottom of `src/config/site.ts`. Change local prices there. Any other edit (projects, design, copy) updates both sites on the next push.
+
+To preview the Somali-market version locally:
+
+```bash
+NEXT_PUBLIC_MARKET=so npm run dev
+```
+
 ## Deploy (GitHub Pages)
 
 The site deploys itself: every push to `main` runs `.github/workflows/deploy.yml`, which builds a static export and publishes it to GitHub Pages.

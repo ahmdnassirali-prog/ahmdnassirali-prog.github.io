@@ -310,6 +310,42 @@ export const site = {
   },
 };
 
+/**
+ * ─────────────────────────────────────────────────────────────
+ *  MARKETS
+ *  One codebase builds two sites. The international site uses everything
+ *  above as written. The Somali-market site (built with NEXT_PUBLIC_MARKET=so)
+ *  applies the overrides below on top. Change local prices here.
+ * ─────────────────────────────────────────────────────────────
+ */
+export type Market = "intl" | "so";
+export const market: Market = process.env.NEXT_PUBLIC_MARKET === "so" ? "so" : "intl";
+
+type PackageOverride = Partial<Pick<(typeof site.pricing.packages)[number], "price" | "features" | "terms">>;
+
+const marketOverrides: Record<Exclude<Market, "intl">, { packages: Record<string, PackageOverride> }> = {
+  so: {
+    packages: {
+      Basic: { price: 150 },
+      Standard: { price: 200 },
+      Premium: {
+        price: 350,
+        features: [
+          "Up to 5 pages (Home, Services, About/Team, Offers, Contact)",
+          "Two languages (English + Somali or Arabic)",
+          "Google Business profile cleanup",
+          "First month of updates free",
+        ],
+      },
+    },
+  },
+};
+
+if (market !== "intl") {
+  const o = marketOverrides[market];
+  site.pricing.packages = site.pricing.packages.map((p) => ({ ...p, ...(o.packages[p.name] ?? {}) }));
+}
+
 export type Site = typeof site;
 
 export const whatsappHref = `https://wa.me/${site.contact.whatsapp}?text=${encodeURIComponent(site.contact.whatsappMessage)}`;
