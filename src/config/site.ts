@@ -92,23 +92,6 @@ export const site = {
 
   projects: [
     {
-      slug: "beder",
-      title: "Beder Hotel",
-      subtitle: "Beder Hotel, Hargeisa",
-      summary: "A hotel website for Beder Hotel in Hargeisa, with rooms and suites, dining, a gallery and online booking.",
-      description:
-        "A full website for a hotel in Hargeisa. Guests browse the rooms and suites, dining and gallery, check availability for their dates and book online, or reach the hotel on WhatsApp.",
-      kind: "client",
-      status: "completed",
-      url: "https://www.bederhotel.com/",
-      sector: "Hospitality",
-      scope: ["Website design", "Development"],
-      images: {
-        desktop: "/work/beder-home.webp",
-        alt: "Beder Hotel website homepage: a hotel bed with gold pillows and the headline Experience Beder Hotel, Luxury Redefined in Hargeisa, with a Book your stay button.",
-      },
-    },
-    {
       slug: "qetc",
       title: "QETC",
       subtitle: "QETC Education & Training Consultancy",
@@ -136,6 +119,23 @@ export const site = {
             caption: "Kuala Lumpur, introduced as the student's new home.",
           },
         ],
+      },
+    },
+    {
+      slug: "beder",
+      title: "Beder Hotel",
+      subtitle: "Beder Hotel, Hargeisa",
+      summary: "A hotel website for Beder Hotel in Hargeisa, with rooms and suites, dining, a gallery and online booking.",
+      description:
+        "A full website for a hotel in Hargeisa. Guests browse the rooms and suites, dining and gallery, check availability for their dates and book online, or reach the hotel on WhatsApp.",
+      kind: "client",
+      status: "completed",
+      url: "https://www.bederhotel.com/",
+      sector: "Hospitality",
+      scope: ["Website design", "Development"],
+      images: {
+        desktop: "/work/beder-home.webp",
+        alt: "Beder Hotel website homepage: a hotel bed with gold pillows and the headline Experience Beder Hotel, Luxury Redefined in Hargeisa, with a Book your stay button.",
       },
     },
     {
